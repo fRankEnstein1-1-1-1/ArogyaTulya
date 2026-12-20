@@ -6039,23 +6039,52 @@ p,
     color: #d9e6d4;
 }
 
-/* Dark mode hero areas */
+/* Dark mode overrides for sections that use --at-green / --at-gold or hardcoded light surfaces */
+
+:root[data-theme="dark"] .eyebrow {
+    color: var(--at-gold);
+}
+
+:root[data-theme="dark"] .brand-mark {
+    color: var(--at-gold);
+    border-color: var(--at-green);
+}
+
+:root[data-theme="dark"] .brand-copy small {
+    color: var(--at-muted);
+}
 
 :root[data-theme="dark"] .hero {
     background: #192a1e;
 }
 
-:root[data-theme="dark"] .hero:before {
+:root[data-theme="dark"] .hero:before,
+:root[data-theme="dark"] .hero-premium .hero-gradient {
     background:
         linear-gradient(90deg,
             rgba(17, 30, 22, .97),
-            rgba(17, 30, 22, .82) 42%,
-            rgba(17, 30, 22, .12) 100%);
+            rgba(17, 30, 22, .85) 42%,
+            rgba(17, 30, 22, .2) 100%);
+}
+
+:root[data-theme="dark"] .hero-premium .eyebrow {
+    color: var(--at-gold);
 }
 
 :root[data-theme="dark"] .hero h1,
 :root[data-theme="dark"] .shop-hero h1 {
     color: #f5f1e5;
+}
+
+:root[data-theme="dark"] .hero-premium h1 em,
+:root[data-theme="dark"] .shop-hero h1 em,
+:root[data-theme="dark"] .collection-head h2 em,
+:root[data-theme="dark"] .section-heading-row h2 em,
+:root[data-theme="dark"] .testimonial-section h2 em,
+:root[data-theme="dark"] .catalogue-heading h2 em,
+:root[data-theme="dark"] .preparation-heading h2 em,
+:root[data-theme="dark"] .franchise-page h2 em {
+    color: var(--at-gold);
 }
 
 :root[data-theme="dark"] .hero-lede,
@@ -6064,8 +6093,9 @@ p,
 }
 
 :root[data-theme="dark"] .shop-hero,
-:root[data-theme="dark"] .pour-section {
-    background: #192a1e;
+:root[data-theme="dark"] .pour-section,
+:root[data-theme="dark"] .preparation-section {
+    background: var(--at-surface);
 }
 
 :root[data-theme="dark"] .pour-section:before {
@@ -6074,14 +6104,327 @@ p,
             transparent 55%);
 }
 
+:root[data-theme="dark"] .pour-side-note span {
+    color: var(--at-gold);
+}
+
 :root[data-theme="dark"] .hero-product-note {
     background: rgba(25, 42, 30, .92);
     color: #f5f1e5;
 }
 
 :root[data-theme="dark"] .hero-product-note small,
-:root[data-theme="dark"] .hero-note span {
-    color: #c0cebd;
+:root[data-theme="dark"] .hero-note span,
+:root[data-theme="dark"] .hero-highlight small,
+:root[data-theme="dark"] .strip-item small,
+:root[data-theme="dark"] .sample-note {
+    color: var(--at-muted);
+}
+
+:root[data-theme="dark"] .hero-note strong,
+:root[data-theme="dark"] .hero-highlight strong,
+:root[data-theme="dark"] .strip-item strong {
+    color: var(--at-text);
+}
+
+:root[data-theme="dark"] .hero-highlight {
+    background: rgba(25, 42, 30, .92);
+    border-color: var(--at-border);
+}
+
+:root[data-theme="dark"] .hero-highlight > span {
+    background: var(--at-green);
+    color: var(--at-green-text);
+}
+
+:root[data-theme="dark"] .hero-bottom-strip {
+    background: rgba(25, 42, 30, .95);
+    border-color: var(--at-border);
+}
+
+:root[data-theme="dark"] .strip-item > svg {
+    color: var(--at-gold);
+}
+
+:root[data-theme="dark"] .preparation-card {
+    background: var(--at-card);
+    border-color: var(--at-border);
+}
+
+:root[data-theme="dark"] .preparation-image span {
+    background: var(--at-gold);
+    color: #102117;
+}
+
+:root[data-theme="dark"] .preparation-heading h2,
+:root[data-theme="dark"] .preparation-copy h3 {
+    color: var(--at-text);
+}
+
+:root[data-theme="dark"] .preparation-copy svg {
+    color: var(--at-green);
+}
+
+:root[data-theme="dark"] .quick-add {
+    background: var(--at-green);
+    color: var(--at-green-text);
+}
+
+:root[data-theme="dark"] .quick-add:hover,
+:root[data-theme="dark"] .product-tag {
+    background: var(--at-gold);
+    color: #102117;
+}
+
+:root[data-theme="dark"] .product-title-row > span {
+    color: var(--at-gold);
+}
+
+:root[data-theme="dark"] .product-card > .text-link,
+:root[data-theme="dark"] .text-link {
+    color: var(--at-green);
+}
+
+/* Dark forest brand sections (previously used --at-green as background) */
+
+:root[data-theme="dark"] .story-section,
+:root[data-theme="dark"] .franchise-section,
+:root[data-theme="dark"] .menu-highlight,
+:root[data-theme="dark"] .franchise-menu-section,
+:root[data-theme="dark"] .franchise-margin-card,
+:root[data-theme="dark"] .franchise-royalty,
+:root[data-theme="dark"] .franchise-raw-material,
+:root[data-theme="dark"] .franchise-cycle,
+:root[data-theme="dark"] .inner-band {
+    background: #103b23;
+    color: #fff5d9;
+}
+
+:root[data-theme="dark"] .menu-highlight h2,
+:root[data-theme="dark"] .menu-highlight > div span:not(.eyebrow),
+:root[data-theme="dark"] .menu-price-list > div span,
+:root[data-theme="dark"] .franchise-menu-copy h2,
+:root[data-theme="dark"] .franchise-menu-prices > div span,
+:root[data-theme="dark"] .franchise-cycle span {
+    color: #fff5d9;
+}
+
+:root[data-theme="dark"] .menu-highlight p,
+:root[data-theme="dark"] .menu-price-list small,
+:root[data-theme="dark"] .franchise-menu-prices small,
+:root[data-theme="dark"] .franchise-margin-card > div:first-child small {
+    color: #d9e6d4;
+}
+
+:root[data-theme="dark"] .menu-highlight .eyebrow,
+:root[data-theme="dark"] .menu-price-list strong,
+:root[data-theme="dark"] .franchise-menu-copy .eyebrow,
+:root[data-theme="dark"] .franchise-menu-copy h2 em,
+:root[data-theme="dark"] .franchise-menu-prices strong,
+:root[data-theme="dark"] .franchise-margin-card > div:first-child span,
+:root[data-theme="dark"] .franchise-margin-card > div:first-child strong,
+:root[data-theme="dark"] .franchise-margin-breakdown p b,
+:root[data-theme="dark"] .franchise-royalty > div > span,
+:root[data-theme="dark"] .franchise-royalty strong,
+:root[data-theme="dark"] .inner-band .eyebrow {
+    color: var(--at-gold);
+}
+
+:root[data-theme="dark"] .inner-band .button-light,
+:root[data-theme="dark"] .story-copy .button-light,
+:root[data-theme="dark"] .franchise-section .button-light {
+    background: var(--at-gold);
+    color: #102117;
+}
+
+/* Closing CTAs and yellow callouts */
+
+:root[data-theme="dark"] .closing-cta,
+:root[data-theme="dark"] .franchise-final-cta,
+:root[data-theme="dark"] .home-franchise-callout {
+    background: #1d3224;
+    border-top: 1px solid var(--at-border);
+    border-bottom: 1px solid var(--at-border);
+}
+
+:root[data-theme="dark"] .closing-cta .eyebrow,
+:root[data-theme="dark"] .closing-cta h2 em,
+:root[data-theme="dark"] .franchise-final-cta .eyebrow,
+:root[data-theme="dark"] .franchise-final-cta h2 em,
+:root[data-theme="dark"] .home-franchise-copy .eyebrow,
+:root[data-theme="dark"] .home-franchise-copy h2 em {
+    color: var(--at-gold);
+}
+
+:root[data-theme="dark"] .closing-cta h2,
+:root[data-theme="dark"] .franchise-final-cta h2,
+:root[data-theme="dark"] .home-franchise-copy h2 {
+    color: var(--at-text);
+}
+
+:root[data-theme="dark"] .franchise-final-cta p,
+:root[data-theme="dark"] .home-franchise-copy p {
+    color: var(--at-muted);
+}
+
+:root[data-theme="dark"] .closing-cta .button-light,
+:root[data-theme="dark"] .franchise-btn-dark,
+:root[data-theme="dark"] .home-franchise-callout .button-dark {
+    background: var(--at-gold);
+    color: #102117;
+    border-color: var(--at-gold);
+}
+
+:root[data-theme="dark"] .franchise-btn-outline {
+    border-color: var(--at-green);
+    color: var(--at-text);
+}
+
+:root[data-theme="dark"] .franchise-final-stamp,
+:root[data-theme="dark"] .home-franchise-mark,
+:root[data-theme="dark"] .home-franchise-mark span {
+    border-color: var(--at-gold);
+    outline-color: var(--at-gold);
+    color: var(--at-gold);
+}
+
+/* Franchise page dark mode fixes */
+
+:root[data-theme="dark"] .franchise-hero {
+    background: var(--at-surface);
+}
+
+:root[data-theme="dark"] .franchise-eyebrow {
+    color: var(--at-gold);
+}
+
+:root[data-theme="dark"] .franchise-hero h1 {
+    color: var(--at-text);
+}
+
+:root[data-theme="dark"] .franchise-hero h1 em {
+    color: var(--at-gold);
+}
+
+:root[data-theme="dark"] .franchise-hero-copy > p,
+:root[data-theme="dark"] .franchise-stat span,
+:root[data-theme="dark"] .franchise-source-note {
+    color: var(--at-muted) !important;
+}
+
+:root[data-theme="dark"] .franchise-text-link {
+    color: var(--at-green);
+}
+
+:root[data-theme="dark"] .franchise-hero-proof {
+    color: var(--at-text);
+}
+
+:root[data-theme="dark"] .franchise-hero-proof strong,
+:root[data-theme="dark"] .franchise-stat strong {
+    color: var(--at-gold);
+}
+
+:root[data-theme="dark"] .franchise-hero-proof i {
+    background: var(--at-border);
+}
+
+:root[data-theme="dark"] .franchise-roundel,
+:root[data-theme="dark"] .franchise-btn-gold {
+    background: var(--at-gold);
+    color: #102117;
+}
+
+:root[data-theme="dark"] .franchise-art-caption {
+    background: var(--at-card);
+    color: var(--at-text);
+    border: 1px solid var(--at-border);
+}
+
+:root[data-theme="dark"] .franchise-art-caption svg,
+:root[data-theme="dark"] .franchise-location-grid svg,
+:root[data-theme="dark"] .franchise-steps > svg {
+    color: var(--at-gold);
+}
+
+:root[data-theme="dark"] .franchise-market-grid {
+    background: var(--at-border);
+    border-color: var(--at-border);
+}
+
+:root[data-theme="dark"] .franchise-stat {
+    background: var(--at-section);
+}
+
+:root[data-theme="dark"] .franchise-packages-section,
+:root[data-theme="dark"] .franchise-numbers {
+    background: var(--at-page);
+}
+
+:root[data-theme="dark"] .franchise-package-card.is-featured {
+    background: #103b23;
+    border-color: #2f6a46;
+    color: #fff5d9;
+}
+
+:root[data-theme="dark"] .franchise-package-card.is-featured .franchise-popular,
+:root[data-theme="dark"] .franchise-package-card.is-featured .franchise-package-icon {
+    background: var(--at-gold);
+    color: #102117;
+}
+
+:root[data-theme="dark"] .franchise-package-card.is-featured h3 {
+    color: #fff5d9;
+}
+
+:root[data-theme="dark"] .franchise-package-card.is-featured > p,
+:root[data-theme="dark"] .franchise-package-card.is-featured .franchise-package-note {
+    color: #d9e6d4;
+}
+
+:root[data-theme="dark"] .franchise-package-card.is-featured .franchise-price,
+:root[data-theme="dark"] .franchise-package-card.is-featured .franchise-package-link {
+    color: var(--at-gold);
+}
+
+:root[data-theme="dark"] .franchise-supply-strip {
+    background: var(--at-section);
+    border: 1px solid var(--at-border);
+    color: var(--at-text);
+}
+
+:root[data-theme="dark"] .franchise-supply-strip svg {
+    color: var(--at-gold);
+}
+
+:root[data-theme="dark"] .franchise-supply-strip p {
+    color: var(--at-muted);
+}
+
+:root[data-theme="dark"] .franchise-roi-grid .roi-warning {
+    background: #3b1f1b;
+}
+
+:root[data-theme="dark"] .franchise-roi-grid .roi-warning span {
+    color: #f4b8a8;
+}
+
+:root[data-theme="dark"] .franchise-roi-grid .roi-warning strong {
+    color: #ff8a6b;
+}
+
+:root[data-theme="dark"] .franchise-roi-grid .roi-warning small {
+    color: #e6b8ad;
+}
+
+:root[data-theme="dark"] .franchise-disclaimer {
+    background: #2b2414;
+    border-left-color: var(--at-gold);
+    color: #e5d8b8;
+}
+
+:root[data-theme="dark"] .franchise-journey {
+    background: var(--at-surface);
 }
 
 /* Mobile adjustments */

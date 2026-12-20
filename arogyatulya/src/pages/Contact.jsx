@@ -7,25 +7,25 @@ const GMAIL_LINK =
   'https://mail.google.com/mail/?view=cm&fs=1&to=info%40arogyatulya.com'
 
 const colors = {
-  green: '#07552A',
-  dark: '#123B25',
-  cream: '#FFF5D9',
-  yellow: '#F4C526',
-  sage: '#EAF0DF',
-  muted: '#596B54',
+  green: 'var(--at-green, #07552A)',
+  dark: 'var(--at-text, #123B25)',
+  cream: 'var(--at-page, #FFF5D9)',
+  yellow: 'var(--at-gold, #F4C526)',
+  sage: 'var(--at-section, #EAF0DF)',
+  muted: 'var(--at-muted, #596B54)',
 }
 
 const styles = {
   page: {
-    background: colors.cream,
+    background: 'var(--at-surface, #FFF5D9)',
     color: colors.dark,
     minHeight: '100vh',
     overflow: 'hidden',
   },
   hero: {
     padding: 'clamp(90px, 12vw, 150px) 8% 75px',
-    background: colors.green,
-    color: colors.cream,
+    background: '#07552A',
+    color: '#FFF5D9',
   },
   eyebrow: {
     display: 'block',
@@ -41,6 +41,7 @@ const styles = {
     lineHeight: 1.05,
     fontWeight: 600,
     margin: '0 0 25px',
+    color: '#FFF5D9',
   },
   heroText: {
     fontSize: 'clamp(16px, 2vw, 19px)',
@@ -80,8 +81,8 @@ const styles = {
     flexDirection: 'column',
     gap: '12px',
     padding: '24px 20px',
-    background: '#FFFFFF',
-    border: '1px solid #E1E8D9',
+    background: 'var(--at-card, #FFFFFF)',
+    border: '1px solid var(--at-border, #E1E8D9)',
     borderRadius: '14px',
     textDecoration: 'none',
     color: colors.dark,
@@ -107,10 +108,11 @@ const styles = {
     fontSize: '17px',
     fontWeight: 700,
     overflowWrap: 'anywhere',
+    color: colors.dark,
   },
   panel: {
     background: colors.sage,
-    border: '1px solid #D7E3CE',
+    border: '1px solid var(--at-border, #D7E3CE)',
     borderRadius: '22px',
     padding: 'clamp(28px, 5vw, 55px)',
     display: 'flex',
@@ -125,7 +127,7 @@ const styles = {
     placeItems: 'center',
     borderRadius: '50%',
     background: colors.green,
-    color: colors.cream,
+    color: 'var(--at-green-text, #FFF5D9)',
     margin: '5px 0',
   },
   panelHeading: {
@@ -148,7 +150,7 @@ const styles = {
     gap: '12px',
     padding: '16px 26px',
     background: colors.green,
-    color: '#FFFFFF',
+    color: 'var(--at-green-text, #FFFFFF)',
     textDecoration: 'none',
     fontWeight: 700,
     fontSize: '15px',
