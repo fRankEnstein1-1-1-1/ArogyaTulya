@@ -1,222 +1,123 @@
 import {
-  ArrowDown,
   ArrowRight,
   ArrowUpRight,
   Leaf,
   Sprout,
-  Heart,
+  HeartPulse,
+  ShieldCheck,
   Flame,
   Star,
-  ShieldCheck,
-  Truck,
-  RefreshCw,
-  Flower2
+  Coffee,
+  CookingPot,
+  Factory,
+  Users,
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { motion } from 'framer-motion'
 import Reveal from '../components/Reveal'
 import PouringAnimation from '../components/PouringAnimation'
 import ProductCard from '../components/ProductCard'
 import { products } from '../data/products'
 
 const benefits = [
-  { icon: Leaf, n: '01', title: 'Thoughtful ingredients', body: 'A considered blend of tea, spices and botanicals, chosen for flavour and character.' },
-  { icon: Flame, n: '02', title: 'A ritual worth keeping', body: 'Inspired by the familiar comfort of a freshly brewed cup, made for everyday moments.' },
-  { icon: Sprout, n: '03', title: 'Rooted in tradition', body: 'A contemporary expression of the chai culture that brings people together.' },
-  { icon: Heart, n: '04', title: 'Made to be shared', body: 'A little warmth for slow mornings, long conversations and everything between.' },
+  { icon: Leaf, n: '01', title: '100% Natural Tea', body: 'Natural goodness is at the heart of the ArogyaTulya tea experience.' },
+  { icon: HeartPulse, n: '02', title: 'Boosts Immunity', body: 'A benefit highlighted in the ArogyaTulya brand material.' },
+  { icon: ShieldCheck, n: '03', title: 'Rich in Antioxidants', body: 'A tea choice that brings antioxidant-rich goodness to the cup.' },
+  { icon: Star, n: '04', title: 'Great Taste', body: 'A delicious cup made to be enjoyed by every family.' },
+]
+
+const preparation = [
+  { icon: CookingPot, number: '01', title: 'Traditional Bhatti', subtitle: 'Authentic taste with rich aroma', image: 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=85' },
+  { icon: Flame, number: '02', title: 'Gas Stove', subtitle: 'Consistent quality and taste', image: 'https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=900&q=85' },
+  { icon: Factory, number: '03', title: 'Advanced Machine', subtitle: 'High hygiene and premium quality', image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85' },
 ]
 
 export default function Home({ onAdd }) {
   return <main>
     <section className="hero hero-premium">
-
-      {/* Background */}
       <div className="hero-background">
-        <img
-          src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1800&q=90"
-          alt="Freshly brewed Indian chai"
-        />
+        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1800&q=90" alt="A freshly brewed cup of Indian chai" />
       </div>
-
       <div className="hero-gradient" />
 
-      {/* Main content */}
       <div className="hero-main-content">
-
-        <span className="eyebrow">
-          <Leaf size={15} />
-          THE ART OF INDIAN CHAI
-        </span>
-
-        <h1>
-          A little warmth.
-          <br />
-          A lot of <em>tradition.</em>
-        </h1>
-
-        <p className="hero-lede">
-          Discover the comforting taste of authentic Indian chai.
-          Thoughtfully imagined for the little moments that
-          make every day special.
-        </p>
-
+        <span className="eyebrow"><Leaf size={16} /> TEA FOR A HEALTHY LIFE</span>
+        <h1>Goodness in<br />every <em>sip.</em></h1>
+        <p className="hero-lede">Health in every cup. Discover the warmth, flavour and everyday comfort of ArogyaTulya tea.</p>
         <div className="hero-buttons">
-          <Link to="/our-chai" className="button button-dark">
-            Explore Our Chai <ArrowRight size={17} />
-          </Link>
-
-          <a href="#story" className="button button-outline">
-            Our Story <ArrowUpRight size={16} />
-          </a>
+          <Link to="/our-chai" className="button button-dark">Explore Our Chai <ArrowRight size={18} /></Link>
+          <a href="#story" className="button button-outline">Our Story <ArrowUpRight size={17} /></a>
         </div>
-
         <div className="hero-note">
-          <div className="note-stamp">
-            <Leaf size={20} />
-          </div>
-          <div>
-            <strong>Rooted in Indian traditions</strong>
-            <span>Made for today's chai lovers.</span>
-          </div>
+          <div className="note-stamp"><Sprout size={22} /></div>
+          <div><strong>Choose ArogyaTulya</strong><span>For a healthier tomorrow.</span></div>
         </div>
-
       </div>
 
-      {/* Floating feature cards */}
       <div className="hero-highlights">
-
-        <div className="hero-highlight">
-          <span><Leaf /></span>
-          <div>
-            <strong>Thoughtful Ingredients</strong>
-            <small>Carefully selected blends.</small>
-          </div>
-        </div>
-
-        <div className="hero-highlight">
-          <span><Sprout /></span>
-          <div>
-            <strong>Traditional Roots</strong>
-            <small>Inspired by Indian chai culture.</small>
-          </div>
-        </div>
-
-        <div className="hero-highlight">
-          <span><Flame /></span>
-          <div>
-            <strong>Rich Flavours</strong>
-            <small>Spices, aroma and warmth.</small>
-          </div>
-        </div>
-
-        <div className="hero-highlight">
-          <span><Heart /></span>
-          <div>
-            <strong>Everyday Rituals</strong>
-            <small>A little pause, every day.</small>
-          </div>
-        </div>
-
+        <div className="hero-highlight"><span><Leaf /></span><div><strong>100% Natural Tea</strong><small>Natural goodness in every cup.</small></div></div>
+        <div className="hero-highlight"><span><HeartPulse /></span><div><strong>Boosts Immunity</strong><small>A benefit featured by the brand.</small></div></div>
+        <div className="hero-highlight"><span><ShieldCheck /></span><div><strong>Rich in Antioxidants</strong><small>Goodness in every sip.</small></div></div>
+        <div className="hero-highlight"><span><Star /></span><div><strong>Great Taste</strong><small>A cup for every family.</small></div></div>
       </div>
 
-      {/* Product packaging */}
       <div className="hero-product">
-
         <div className="hero-product-image">
-          <img
-            src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=1000&q=90"
-            alt="A cup of Indian chai"
-          />
+          <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=1000&q=90" alt="A warm cup of chai" />
         </div>
-
         <div className="chai-package">
-          <div className="package-logo">
-            <Leaf size={30} />
-            <strong>ArogyaTulya</strong>
-            <small>THE EVERYDAY CHAI RITUAL</small>
-          </div>
-
-          <div className="package-title">
-            MASALA
-            <strong>CHAI</strong>
-          </div>
-
-          <div className="package-bottom">
-            <span>AN EVERYDAY FAVOURITE</span>
-            <span>100 g · SAMPLE PACK</span>
-          </div>
+          <div className="package-logo"><Leaf size={30} /><strong>ArogyaTulya</strong><small>TEA FOR A HEALTHY LIFE</small></div>
+          <div className="package-title">GOODNESS<strong>IN EVERY SIP</strong></div>
+          <div className="package-bottom"><span>MADE WITH CARE</span><span>MADE FOR EVERYDAY</span></div>
         </div>
-
       </div>
 
-      {/* Bottom benefits strip */}
       <div className="hero-bottom-strip">
-
-        <div className="strip-item">
-          <Truck />
-          <div>
-            <strong>Free Shipping</strong>
-            <small>Placeholder benefit</small>
-          </div>
-        </div>
-
-        <div className="strip-item">
-          <Leaf />
-          <div>
-            <strong>Thoughtful Blends</strong>
-            <small>Made with care</small>
-          </div>
-        </div>
-
-        <div className="strip-item">
-          <ShieldCheck />
-          <div>
-            <strong>Quality First</strong>
-            <small>Every cup matters</small>
-          </div>
-        </div>
-
-        <div className="strip-item">
-          <RefreshCw />
-          <div>
-            <strong>Chai, Your Way</strong>
-            <small>Find your favourite</small>
-          </div>
-        </div>
-
+        <div className="strip-item"><Leaf /><div><strong>Natural Goodness</strong><small>Tea for a healthy life</small></div></div>
+        <div className="strip-item"><Coffee /><div><strong>Delicious Taste</strong><small>A satisfying cup</small></div></div>
+        <div className="strip-item"><Sprout /><div><strong>Premium Quality</strong><small>Made with care</small></div></div>
+        <div className="strip-item"><Users /><div><strong>For Every Family</strong><small>Share the chai moment</small></div></div>
       </div>
-
     </section>
 
     <section id="pour" className="pour-section section-pad">
       <div className="section-intro">
-        <Reveal><span className="eyebrow">THE BEAUTY IS IN THE BREW</span><h2>Hear that? That's<br /><em>your moment</em> brewing.</h2><p>Before the first sip, there's the pour. The aroma. The pause. We believe the little things make a day feel whole.</p></Reveal>
+        <Reveal><span className="eyebrow">GOODNESS IN EVERY SIP</span><h2>Every cup has<br /><em>a little magic.</em></h2><p>From the first pour to the final sip, make a little room for the warmth and comfort of ArogyaTulya chai.</p></Reveal>
       </div>
       <PouringAnimation />
-      <div className="pour-side-note"><span>02 — THE DAILY RITUAL</span><p>Pour generously.<br />Stay a little longer.</p></div>
+      <div className="pour-side-note"><span>02 — THE DAILY CHAI RITUAL</span><p>Pour generously.<br />Share the goodness.</p></div>
     </section>
 
     <section id="benefits" className="benefits-section section-pad">
-      <Reveal className="section-heading-row"><div><span className="eyebrow">OUR WAY OF MAKING CHAI</span><h2>Good things,<br /><em>in every cup.</em></h2></div><p>Not a promise of miracles. Just a thoughtful approach to the ingredients, flavours and rituals we bring together.</p></Reveal>
-      <div className="benefit-grid">{benefits.map((b, i) => <Reveal delay={i * .08} className="benefit-item" key={b.n}><div className="benefit-top"><span>{b.n}</span><b.icon size={25} strokeWidth={1.35} /></div><h3>{b.title}</h3><p>{b.body}</p></Reveal>)}</div>
+      <Reveal className="section-heading-row"><div><span className="eyebrow">WHY AROGYATULYA</span><h2>Goodness in every<br /><em>cup.</em></h2></div><p>Natural tea, delicious taste and the goodness of tea traditions — discover what makes ArogyaTulya special.</p></Reveal>
+      <div className="benefit-grid">{benefits.map((b, i) => <Reveal delay={i * .08} className="benefit-item" key={b.n}><div className="benefit-top"><span>{b.n}</span><b.icon size={27} strokeWidth={1.5} /></div><h3>{b.title}</h3><p>{b.body}</p></Reveal>)}</div>
     </section>
 
     <section className="collection-section section-pad">
-      <div className="collection-head"><Reveal><span className="eyebrow">A CUP FOR EVERY KIND OF DAY</span><h2>Meet your new<br /><em>favourite ritual.</em></h2></Reveal><Reveal><Link to="/our-chai" className="text-link">Explore all chai <ArrowUpRight size={16} /></Link></Reveal></div>
-      <div className="product-grid home-products">{products.slice(0, 3).map((p, i) => <ProductCard key={p.id} product={p} onAdd={onAdd} index={i} />)}</div>
+      <div className="collection-head"><Reveal><span className="eyebrow">EXPLORE THE AROGYATULYA RANGE</span><h2>Find your kind<br /><em>of chai.</em></h2></Reveal><Reveal><Link to="/our-chai" className="text-link">View all 8 varieties <ArrowUpRight size={17} /></Link></Reveal></div>
+      <div className="product-grid home-products">{products.slice(0, 4).map((p, i) => <ProductCard key={p.id} product={p} onAdd={onAdd} index={i} />)}</div>
     </section>
 
     <section id="story" className="story-section">
-      <div className="story-image"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1200&q=85" alt="Tea being prepared with natural ingredients" loading="lazy" /></div>
-      <div className="story-copy"><span className="eyebrow">A STORY STEEPED IN FEELING</span><h2>From our roots<br />to <em>your routine.</em></h2><p>Chai has always been more than what's in the cup. It's the first welcome at home, the conversation that runs late, the familiar comfort of someone asking, “Ek chai?”</p><p>ArogyaTulya is imagined around that feeling — bringing the richness of Indian chai culture into a thoughtful, contemporary experience.</p><Link to="/our-chai" className="button button-light">Find your chai <ArrowRight size={16} /></Link><span className="story-watermark">AT.</span></div>
+      <div className="story-image"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1200&q=85" alt="A cup of tea prepared for sharing" loading="lazy" /></div>
+      <div className="story-copy"><span className="eyebrow">AROGYATULYA — TEA FOR A HEALTHY LIFE</span><h2>Pure, healthy<br />& <em>delicious tea.</em></h2><p>Goodness in every sip. Health in every cup. ArogyaTulya brings together the everyday love for chai and a brand philosophy centred on natural goodness, taste and quality.</p><p>Whether it is a familiar regular tea or a refreshing speciality, there is an ArogyaTulya cup for the moments you love.</p><Link to="/our-chai" className="button button-light">Discover our varieties <ArrowRight size={17} /></Link><span className="story-watermark">AT.</span></div>
+    </section>
+
+    <section className="preparation-section section-pad">
+      <Reveal className="preparation-heading"><span className="eyebrow">THE AROGYATULYA WAY</span><h2>How our tea<br /><em>is made.</em></h2><p>Three preparation approaches featured in the ArogyaTulya story, each bringing its own character to the cup.</p></Reveal>
+      <div className="preparation-grid">{preparation.map((item, i) => <Reveal className="preparation-card" delay={i * .1} key={item.number}><div className="preparation-image"><img src={item.image} alt={item.title} loading="lazy"/><span>{item.number}</span></div><div className="preparation-copy"><item.icon size={25}/><h3>{item.title}</h3><p>{item.subtitle}</p></div></Reveal>)}</div>
+    </section>
+
+    <section className="menu-highlight">
+      <div><span className="eyebrow">A CUP FOR EVERY MOMENT</span><h2>Chai, coffee<br />& good company.</h2><p>Explore the everyday menu featured by ArogyaTulya.</p></div>
+      <div className="menu-price-list"><div><span>Regular Tea</span><strong>₹10</strong></div><div><span>Special Tea</span><strong>₹20</strong></div><div><span>Coffee</span><strong>₹40</strong></div><small>Serving prices as shown in the client's franchise poster.</small></div>
     </section>
 
     <section className="testimonial-section section-pad">
-      <Reveal><span className="eyebrow">KIND WORDS, WARM CUPS</span><h2>A little love<br /><em>from the chai table.</em></h2></Reveal>
+      <Reveal><span className="eyebrow">MADE FOR CHAI LOVERS</span><h2>Everyday moments,<br /><em>made warmer.</em></h2></Reveal>
       <div className="testimonial-grid">
-        {[['“A lovely little ritual to look forward to. The flavour feels familiar in the best way.”', 'Sample customer', '01'], ['“The kind of chai that makes you put your phone down and enjoy the moment.”', 'Sample customer', '02'], ['“Beautifully presented and a comforting cup. Looking forward to trying more.”', 'Sample customer', '03']].map(([q, n, num]) => <Reveal className="quote-card" key={num}><div className="quote-stars"><Star /><Star /><Star /><Star /><Star /></div><blockquote>{q}</blockquote><div className="quote-by"><span>{num}</span><strong>{n}</strong><small>PROTOTYPE TESTIMONIAL</small></div></Reveal>)}
+        {[['“A lovely little ritual to look forward to. The flavour feels familiar in the best way.”', 'Sample customer', '01'], ['“The kind of chai that makes you put your phone down and enjoy the moment.”', 'Sample customer', '02'], ['“A comforting cup to share with family and friends.”', 'Sample customer', '03']].map(([q, n, num]) => <Reveal className="quote-card" key={num}><div className="quote-stars"><Star /><Star /><Star /><Star /><Star /></div><blockquote>{q}</blockquote><div className="quote-by"><span>{num}</span><strong>{n}</strong><small>PROTOTYPE TESTIMONIAL</small></div></Reveal>)}
       </div><p className="sample-note">Testimonials shown are sample copy for prototype presentation.</p>
     </section>
-    <section className="closing-cta"><span className="eyebrow">MAKE ROOM FOR A BETTER PAUSE</span><h2>Your next favourite<br /><em>cup is waiting.</em></h2><Link className="button button-light" to="/our-chai">Explore the collection <ArrowRight size={16} /></Link><div className="closing-seal">A<br />T</div></section>
+    <section className="closing-cta"><span className="eyebrow">TEA FOR A HEALTHY LIFE</span><h2>Choose ArogyaTulya<br /><em>for a healthier tomorrow.</em></h2><Link className="button button-light" to="/our-chai">Explore our chai <ArrowRight size={17} /></Link><div className="closing-seal">A<br />T</div></section>
   </main>
 }

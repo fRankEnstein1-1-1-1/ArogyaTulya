@@ -6,10 +6,10 @@ export default function ProductCard({ product, onAdd, index = 0 }) {
     <div className="product-image-wrap">
       <img src={product.image} alt={product.name} loading="lazy" onError={e => {e.currentTarget.src='https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=900&q=80'}}/>
       <span className="product-tag">{product.tag}</span>
-      <button className="quick-add" onClick={() => onAdd(product)} aria-label={`Add ${product.name} to cart`}><Plus size={18}/></button>
+      <button className="quick-add" onClick={() => onAdd(product)} aria-label={`Add ${product.name} to your enquiry bag`}><Plus size={18}/></button>
     </div>
     <div className="product-meta"><span>{product.category}</span><span>{product.size}</span></div>
-    <div className="product-title-row"><h3>{product.name}</h3><span>₹{product.price}</span></div>
+    <div className="product-title-row"><h3>{product.name}</h3><span>{product.price == null ? 'Enquire' : `₹${product.price}`}</span></div>
     <p>{product.note}</p>
     <button className="text-link" onClick={() => onAdd(product)}>Add to bag <ArrowUpRight size={15}/></button>
   </motion.article>
