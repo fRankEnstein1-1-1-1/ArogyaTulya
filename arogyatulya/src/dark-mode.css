@@ -1,0 +1,131 @@
+/* ArogyaTulya — automatic system dark theme.
+   Light mode remains the default. This stylesheet only activates when the
+   visitor's operating system/browser prefers dark mode. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --dm-bg: #111f17;
+    --dm-surface: #1a2d20;
+    --dm-surface-2: #22392a;
+    --dm-text: #f4f0e4;
+    --dm-muted: #c0cbbb;
+    --dm-green: #a9c98f;
+    --dm-gold: #edc66b;
+    --dm-border: rgba(225, 235, 216, .16);
+  }
+
+  html, body { background: var(--dm-bg) !important; color: var(--dm-text); }
+  body, .site-shell { background: var(--dm-bg) !important; color: var(--dm-text); }
+  p, li, .hero-lede, .inner-lede, .contact-intro p,
+  .contact-card p, .story-detail-copy p, .franchise-page p {
+    color: var(--dm-muted);
+  }
+  h1, h2, h3, h4, strong, .product-title-row h3,
+  .brand-copy strong, .contact-card strong { color: var(--dm-text); }
+  h1 em, h2 em, .hero h1 em, .inner-hero h1 em,
+  .franchise-page h1 em, .franchise-page h2 em { color: var(--dm-gold) !important; }
+  .eyebrow, .inner-hero .eyebrow, .franchise-eyebrow { color: var(--dm-gold); }
+
+  /* Navigation and mobile menu */
+  .nav-wrap { background: rgba(17, 31, 23, .94) !important; border-color: var(--dm-border) !important; }
+  .brand-mark { color: var(--dm-gold); border-color: var(--dm-green); }
+  .brand-copy small, .nav-link, .icon-button { color: var(--dm-muted); }
+  .nav-link:hover, .nav-link.active { color: var(--dm-gold); }
+  .nav-link.active:after { background: var(--dm-gold); }
+  .mobile-panel { background: var(--dm-surface) !important; }
+  .mobile-panel a, .mobile-panel button { color: var(--dm-text) !important; border-color: var(--dm-border) !important; }
+  .cart-count { background: var(--dm-gold); color: #17251b; }
+
+  /* Home and catalogue surfaces */
+  .hero { background: #18291e !important; }
+  .hero:before { background:
+    radial-gradient(ellipse at 16% 42%, rgba(35, 62, 43, .96), transparent 54%),
+    linear-gradient(90deg, #17291d 0%, rgba(23, 41, 29, .94) 36%, rgba(23, 41, 29, .25) 72%, rgba(8, 18, 11, .35)) !important; }
+  .hero-texture { opacity: .2; mix-blend-mode: screen; }
+  .hero h1, .hero-note strong, .section-intro h2, .section-heading-row h2,
+  .collection-head h2, .testimonial-section h2, .catalogue-heading h2,
+  .story-copy h2 { color: var(--dm-text) !important; }
+  .hero-lede, .hero-note span, .section-intro p { color: var(--dm-muted) !important; }
+  .hero-product-note { background: rgba(26, 45, 32, .92) !important; color: var(--dm-text); }
+  .hero-product-note small { color: var(--dm-muted); }
+  .pour-section, .collection-section, .catalogue, .benefits-section,
+  .testimonial-section, .inner-page, .inner-content, .story-methods,
+  .franchise-packages-section, .franchise-support-section,
+  .franchise-menu-section, .franchise-locations, .franchise-raw-material,
+  .franchise-roi-wrap { background: var(--dm-bg) !important; }
+  .pour-section:before { background: radial-gradient(circle at 63% 50%, rgba(44, 67, 45, .75), transparent 65%) !important; }
+  .pour-glow { background: radial-gradient(circle, rgba(102, 119, 72, .28), transparent 70%) !important; }
+  .benefit-item, .quote-card, .product-card, .contact-card,
+  .inner-benefit, .story-method, .franchise-package-card,
+  .franchise-support-card, .franchise-stat, .franchise-margin-card {
+    background: var(--dm-surface) !important;
+    color: var(--dm-text) !important;
+    border-color: var(--dm-border) !important;
+  }
+  .benefit-item h3, .quote-card blockquote, .product-title-row h3,
+  .inner-benefit h3, .story-method h3, .franchise-package-card h3,
+  .franchise-support-card h3 { color: var(--dm-text) !important; }
+  .benefit-item p, .quote-card p, .product-card p,
+  .inner-benefit p, .story-method p, .franchise-package-card p,
+  .franchise-support-card p { color: var(--dm-muted) !important; }
+  .product-image-wrap { background: var(--dm-surface-2) !important; }
+  .product-tag { background: #4c432a !important; color: #ffe4a0 !important; }
+  .quick-add { background: var(--dm-gold) !important; color: #18251b !important; }
+  .filter-pills button { background: var(--dm-surface) !important; color: var(--dm-muted) !important; border-color: var(--dm-border) !important; }
+  .filter-pills button.selected, .filter-pills button:hover { background: #8e6336 !important; color: #fff8e8 !important; }
+  .result-count, .catalogue-footnote { color: var(--dm-muted) !important; }
+
+  /* Brand story and callouts */
+  .story-section { background: #1b3826 !important; }
+  .story-copy, .spice-story-copy { color: var(--dm-text) !important; }
+  .story-copy p { color: var(--dm-muted) !important; }
+  .spice-story-section { background: #583d2d !important; }
+  .closing-cta, .home-franchise-callout { background: #403923 !important; color: var(--dm-text) !important; }
+  .closing-cta h2, .home-franchise-callout h2 { color: var(--dm-text) !important; }
+
+  /* Inner pages and franchise */
+  .inner-hero, .franchise-hero { background: #1b3323 !important; color: var(--dm-text) !important; }
+  .inner-hero h1, .inner-hero h2, .franchise-hero h1,
+  .franchise-hero h2, .franchise-section-intro h2 { color: var(--dm-text) !important; }
+  .inner-band, .franchise-market, .franchise-supply-strip,
+  .franchise-cycle, .franchise-journey, .franchise-steps { background: var(--dm-surface-2) !important; color: var(--dm-text) !important; }
+  .franchise-package-card.featured, .franchise-package-card.is-featured { background: #294633 !important; }
+  .franchise-price, .franchise-royalty strong, .franchise-stat strong { color: var(--dm-gold) !important; }
+  .franchise-table-wrap { background: var(--dm-surface) !important; border-color: var(--dm-border) !important; }
+  .franchise-table th { background: #294633 !important; color: var(--dm-text) !important; }
+  .franchise-table td { color: var(--dm-muted) !important; border-color: var(--dm-border) !important; }
+  .franchise-table tr:nth-child(even) { background: rgba(255,255,255,.025) !important; }
+  .franchise-disclaimer, .franchise-source-note, .franchise-note { color: var(--dm-muted) !important; }
+  .franchise-final-cta { background: #263d2b !important; color: var(--dm-text) !important; }
+  .franchise-final-cta h2 { color: var(--dm-text) !important; }
+  .franchise-final-stamp { border-color: var(--dm-gold) !important; color: var(--dm-gold) !important; }
+
+  /* Buttons, links, footer and cart */
+  .button-outline, .franchise-btn-outline { color: var(--dm-text) !important; border-color: var(--dm-green) !important; background: transparent !important; }
+  .button-dark, .franchise-btn-dark { background: #a8c58d !important; color: #14251b !important; border-color: #a8c58d !important; }
+  .button-light, .franchise-btn-gold { background: var(--dm-gold) !important; color: #17251b !important; border-color: var(--dm-gold) !important; }
+  .text-link, .franchise-text-link { color: var(--dm-gold) !important; }
+  .footer { background: #0c1911 !important; color: var(--dm-text) !important; }
+  .footer p, .footer-col a, .footer-col span, .footer-bottom { color: var(--dm-muted); }
+  .footer-col .eyebrow { color: var(--dm-gold) !important; }
+  .footer-bottom { border-color: var(--dm-border) !important; }
+  .cart-drawer { background: var(--dm-surface) !important; color: var(--dm-text) !important; }
+  .cart-drawer h2, .cart-item-info h3, .subtotal { color: var(--dm-text) !important; }
+  .cart-item, .drawer-bottom { border-color: var(--dm-border) !important; }
+  .cart-item-info > span, .drawer-bottom p, .continue-link { color: var(--dm-muted) !important; }
+  .quantity button { color: var(--dm-text) !important; border-color: var(--dm-border) !important; }
+
+  /* Contact page may use inline styles: !important lets system theme override them. */
+  .contact-page, .contact-content { background: var(--dm-bg) !important; color: var(--dm-text) !important; }
+  .contact-page .contact-email-panel, .contact-page [class*="contact-email"] {
+    background: var(--dm-surface-2) !important;
+    color: var(--dm-text) !important;
+    border-color: var(--dm-border) !important;
+  }
+  .contact-page h1, .contact-page h2, .contact-page h3,
+  .contact-page strong { color: var(--dm-text) !important; }
+  .contact-page p, .contact-page small { color: var(--dm-muted) !important; }
+  .contact-page .contact-email-icon { background: var(--dm-gold) !important; color: #17251b !important; }
+
+  ::selection { background: #d7b96d; color: #14251b; }
+}

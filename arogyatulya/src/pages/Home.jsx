@@ -17,6 +17,7 @@ import Reveal from '../components/Reveal'
 import PouringAnimation from '../components/PouringAnimation'
 import ProductCard from '../components/ProductCard'
 import { products } from '../data/products'
+import { Handshake } from 'lucide-react'
 
 const benefits = [
   { icon: Leaf, n: '01', title: '100% Natural Tea', body: 'Natural goodness is at the heart of the ArogyaTulya tea experience.' },
@@ -110,6 +111,18 @@ export default function Home({ onAdd }) {
     <section className="menu-highlight">
       <div><span className="eyebrow">A CUP FOR EVERY MOMENT</span><h2>Chai, coffee<br />& good company.</h2><p>Explore the everyday menu featured by ArogyaTulya.</p></div>
       <div className="menu-price-list"><div><span>Regular Tea</span><strong>₹10</strong></div><div><span>Special Tea</span><strong>₹20</strong></div><div><span>Coffee</span><strong>₹40</strong></div><small>Serving prices as shown in the client's franchise poster.</small></div>
+    </section>
+
+    <section className="franchise-section section-pad">
+      <div className="franchise-copy"><span className="eyebrow">GROW WITH AROGYATULYA</span><h2>Healthy tea.<br/><em>Wealthy business.</em></h2><p>Bring the ArogyaTulya chai experience to your neighbourhood. Explore our advertised partnership packages and receive support from setup to day-to-day operations.</p><Link to="/contact" className="button button-light">Enquire about a franchise <ArrowRight size={17}/></Link></div>
+      <div className="franchise-packages"><span className="package-kicker">FRANCHISE OPTIONS</span><div><span>Taluka City</span><strong>₹3.50 lakh</strong></div><div><span>District City</span><strong>₹4.25 lakh</strong></div><div><span>Metro City</span><strong>₹5.00 lakh</strong></div><p>₹0 royalty advertised by the brand.</p><small>Package figures and terms are subject to confirmation by ArogyaTulya.</small></div>
+      <div className="franchise-support"><span>PARTNER SUPPORT</span><p>Store setup · Product display · Training · Tea powder &amp; masala supply · Marketing support</p></div>
+    </section>
+
+    <section className="home-franchise-callout section-pad">
+      <div className="home-franchise-mark"><Handshake size={42}/><span>GROW WITH<br/>AROGYATULYA</span></div>
+      <div className="home-franchise-copy"><span className="eyebrow">A BUSINESS OPPORTUNITY</span><h2>Love chai? Make it<br/><em>your business.</em></h2><p>Explore three advertised franchise packages, company support and the details to consider before opening your ArogyaTulya Tea Store.</p></div>
+      <Link to="/franchise" className="button button-dark">Explore franchise <ArrowRight size={18}/></Link>
     </section>
 
     <section className="testimonial-section section-pad">
