@@ -6448,3 +6448,56 @@ p,
         display: inline;
     }
 }
+/* ===== Mobile and dark mode refinements ===== */
+@media (max-width: 680px) {
+    .site-shell { overflow-x: clip; }
+
+    .hero-highlights {
+        position: relative;
+        inset: auto;
+        width: auto;
+        margin: 12px 6% 0;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .hero-highlight {
+        min-width: 0;
+        min-height: 70px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .hero-highlight > span { flex-shrink: 0; width: 34px; height: 34px; }
+
+    /* 44px touch targets */
+    .nav-actions .icon-button,
+    .nav-actions .theme-toggle { min-width: 44px; min-height: 44px; }
+    .quantity button { min-width: 36px; min-height: 36px; }
+    .footer-col a { padding-block: 5px; }
+
+    /* 16px stops iOS zooming into focused fields */
+    .site-shell input,
+    .site-shell select,
+    .site-shell textarea { font-size: 16px; }
+
+    /* long menus and carts stay reachable */
+    .mobile-panel { max-height: calc(100dvh - 76px); overflow-y: auto; }
+    .cart-drawer { width: 100%; max-width: 100%; overflow-y: auto; overscroll-behavior: contain; padding-bottom: env(safe-area-inset-bottom, 0px); }
+
+    .franchise-table-wrap { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}
+
+@media (max-width: 360px) {
+    .brand-copy small { display: none; }
+}
+
+:root[data-theme="dark"] .cart-count { color: var(--at-green-text); }
+:root[data-theme="dark"] .quote-card blockquote { color: var(--at-text); }
+:root[data-theme="dark"] .closing-seal,
+:root[data-theme="dark"] .shop-scroll { color: var(--at-green); }
+:root[data-theme="dark"] .franchise-roundel,
+:root[data-theme="dark"] .franchise-roundel strong { color: #17251b; }
+:root[data-theme="dark"] .franchise-break-even :is(span, small),
+:root[data-theme="dark"] .franchise-roi-grid > div:not(.roi-warning) :is(span, small) { color: var(--at-muted); }

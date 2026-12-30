@@ -18,6 +18,7 @@ function Site() {
   })
   useEffect(() => {
     document.documentElement.dataset.theme = theme
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#111e16' : '#f5f1e8')
     try { localStorage.setItem('arogyatulya-theme', theme) } catch {}
   }, [theme])
   const toggleTheme = () => setTheme(current => current === 'dark' ? 'light' : 'dark')
